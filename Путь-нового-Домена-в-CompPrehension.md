@@ -10,23 +10,30 @@
 
 (плагинная архитектура: факт. Модули java-проекта)
 
+Модули проекта, являющиеся ключевыми для разработки (`core`, `strategies`, `server`):  
+![image](https://github.com/user-attachments/assets/ea215276-699b-47ce-904a-97216e9a6576)
+
+
 (UI и ts-код)
 
 ## Окружение для разработки
 
 - Java (JDK 21 на момент написания в 2024)
 - maven
-
 - MySQL 8.0+
 - IntelliJ IDEA
 
-- фреймворки и библиотеки: Spring Boot, Hibernate/Persistence, lombok, ...?
+- фреймворки и библиотеки: 
+ - Как основа кода проекта: Spring Boot, Hibernate/Persistence, lombok, etc.
+ - thirdparty/[its_QuestionGen](https://github.com/Max-Person/its_QuestionGen) — для установки нужно запустить `thirdparty/install.sh` для добавления необходимых JAR в локальное хранилище пакетов maven.
 
 ## Требования к новому домену
 
 (обзор java-интерфейса абстрактного домена упрощённой/сжатой форме)
 
 (что должен определять домен, что должен уметь делать, какие методы должны быть при определены или могут быть при определены)
+
+(новая локализация в `modules/core/src/main/resources/org/vstu/compprehension/models/businesslogic/domains/my-cool-domain-messages_{ru,en}.properties`)
 
 ## Концепты и законы
 
