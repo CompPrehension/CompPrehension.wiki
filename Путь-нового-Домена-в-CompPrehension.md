@@ -18,8 +18,8 @@ CompPrehension — это развивающийся проект, создан�
 - IntelliJ IDEA
 
 Фреймворки и библиотеки: 
- - используются в основном кода проекта: Spring Boot, Hibernate/Persistence, lombok, etc.
- - thirdparty/[its_QuestionGen](https://github.com/Max-Person/its_QuestionGen), включает в себя `its_Reasoner`  — для установки нужно запустить `thirdparty/install.sh` для добавления необходимых JAR в локальное хранилище пакетов maven.
+ - используются в основном коде проекта: Spring Boot, Hibernate/Persistence, lombok, etc.
+ - thirdparty/[its_QuestionGen](https://github.com/Max-Person/its_QuestionGen), включает в себя `its_Reasoner` — (с конца 2024) установка запускается в рамках обычной синхронизации проекта с помощью Maven.
 
 
 ***
